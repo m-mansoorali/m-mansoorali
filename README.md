@@ -19,6 +19,7 @@ Passionate about Kubernetes, automation, distributed systems and high-performanc
 - Certified Kubernetes Administrator
 - Certified Kubernetes Application Developer
 - Hashicorp Vault Certified Associate
+- Certified SAFe® Practitioner
 
 ### 🌱 Interests
 
