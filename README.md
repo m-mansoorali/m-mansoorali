@@ -1,16 +1,30 @@
-## Hi there 👋
+# Hi, I'm Mansoor Ali 👋
 
-<!--
-**m-mansoorali/m-mansoorali** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Platform Engineer | DevOps | Cloud & HPC Infrastructure
 
-Here are some ideas to get you started:
+Platform Engineer working on cloud-native platforms and scientific research infrastructure. 
+Passionate about Kubernetes, automation, distributed systems and high-performance computing.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🛠️ Tech Stack
+
+- **Cloud:** AWS, OpenStack
+- **Containers:** Kubernetes, Docker, RKE2
+- **IaC:** Terraform, Ansible
+- **GitOps:** FluxCD, Helm, Kustomize
+- **CI/CD:** GitHub Actions, GitLab CI, Jenkins
+- **HPC:** Slurm, Linux, XRootD
+
+### 🏅 Certifications
+
+- Certified Kubernetes Administrator
+- Certified Kubernetes Application Developer
+- Hashicorp Vault Certified Associate
+
+### 🌱 Interests
+
+Cloud-native infrastructure, scientific computing, HPC and AI infrastructure.
+
+### 📫 Connect
+
+- LinkedIn: www.linkedin.com/in/imansoor-ali
+- GitHub: m-mansoorali
